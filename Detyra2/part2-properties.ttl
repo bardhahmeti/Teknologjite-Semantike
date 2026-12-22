@@ -1,0 +1,35 @@
+@prefix : <http://example.org/university#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# PART 2 - Define Properties
+
+# Property 1: Student enrolls in Course
+:enrollsIn rdf:type rdf:Property .
+:enrollsIn rdfs:domain :Student .
+:enrollsIn rdfs:range :Course .
+
+# Property 2: Professor teaches Course
+:teaches rdf:type rdf:Property .
+:teaches rdfs:domain :Professor .
+:teaches rdfs:range :Course .
+
+# Property 3: Student belongs to Faculty
+:belongsToFaculty rdf:type rdf:Property .
+:belongsToFaculty rdfs:domain :Student .
+:belongsToFaculty rdfs:range :Faculty .
+
+# Property 4: Professor works at Faculty
+:worksAtFaculty rdf:type rdf:Property .
+:worksAtFaculty rdfs:domain :Professor .
+:worksAtFaculty rdfs:range :Faculty .
+
+# Property 5: Faculty offers Course
+:offersCourse rdf:type rdf:Property .
+:offersCourse rdfs:domain :Faculty .
+:offersCourse rdfs:range :Course .
+
+# Property 6: University has Faculty
+:hasFaculty rdf:type rdf:Property .
+:hasFaculty rdfs:domain :University .
+:hasFaculty rdfs:range :Faculty .
