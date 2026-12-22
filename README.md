@@ -1,0 +1,2 @@
+# Teknologjite-Semantike
+Teknologjite-Semantike
