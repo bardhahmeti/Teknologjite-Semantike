@@ -1,0 +1,51 @@
+@prefix : <http://example.org/university#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# PART 3 - Create RDF Triples
+
+# Universities
+:UBT rdf:type :University .
+
+# Faculties
+:ComputerScienceFaculty rdf:type :Faculty .
+:EconomicsFaculty rdf:type :Faculty .
+
+# Students
+:Bardh rdf:type :Student .
+:Arta rdf:type :Student .
+
+# Professors
+:ProfessorRamadan rdf:type :Professor .
+:ProfessorErmira rdf:type :Professor .
+
+# Courses
+:SemanticTechnologies rdf:type :Course .
+:SoftwareEngineering rdf:type :Course .
+:DatabaseSystems rdf:type :Course .
+
+# University has faculties
+:UBT :hasFaculty :ComputerScienceFaculty .
+:UBT :hasFaculty :EconomicsFaculty .
+
+# Students enroll in courses
+:Bardh :enrollsIn :SemanticTechnologies .
+:Bardh :enrollsIn :SoftwareEngineering .
+:Arta :enrollsIn :DatabaseSystems .
+
+# Professors teach courses
+:ProfessorRamadan :teaches :SoftwareEngineering .
+:ProfessorErmira :teaches :SemanticTechnologies .
+
+# Students belong to faculties
+:Bardh :belongsToFaculty :ComputerScienceFaculty .
+:Arta :belongsToFaculty :EconomicsFaculty .
+
+# Professors work at faculties
+:ProfessorRamadan :worksAtFaculty :ComputerScienceFaculty .
+:ProfessorErmira :worksAtFaculty :ComputerScienceFaculty .
+
+# Faculties offer courses
+:ComputerScienceFaculty :offersCourse :SemanticTechnologies .
+:ComputerScienceFaculty :offersCourse :SoftwareEngineering .
+:EconomicsFaculty :offersCourse :DatabaseSystems .
