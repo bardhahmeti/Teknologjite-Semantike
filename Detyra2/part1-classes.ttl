@@ -1,0 +1,25 @@
+@prefix : <http://example.org/university#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# PART 1 - Identify Classes
+
+# Class 1: Person
+:Person rdf:type rdfs:Class .
+
+# Class 2: Student
+:Student rdf:type rdfs:Class .
+:Student rdfs:subClassOf :Person .
+
+# Class 3: Professor
+:Professor rdf:type rdfs:Class .
+:Professor rdfs:subClassOf :Person .
+
+# Class 4: Course
+:Course rdf:type rdfs:Class .
+
+# Class 5: Faculty
+:Faculty rdf:type rdfs:Class .
+
+# Class 6: University
+:University rdf:type rdfs:Class .
